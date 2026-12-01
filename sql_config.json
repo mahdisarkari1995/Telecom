@@ -1,0 +1,6 @@
+{
+  "server": "WIN-KCJ1P8TATPG",
+  "database": "DW",
+  "table": "dimcustomer",
+  "fact_table": "FactLogin"
+}

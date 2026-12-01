@@ -1,0 +1,1 @@
+"""TikTok signup assistant."""

@@ -1,0 +1,34 @@
+# Secrets
+database login.md
+proxy.txt
+proxy_config.json
+.env
+.env.*
+
+# Local customer data / PII
+Import/
+*.xlsx
+*.xls
+sample_customer.csv
+Data usage report.csv
+
+# Local recordings and screenshots
+*.mht
+*.png
+*.PNG
+
+# Runtime / captures
+artifacts/
+__pycache__/
+*.pyc
+.venv/
+HTTP Requests/traffic_replay_system/data/raw_flows/*
+!HTTP Requests/traffic_replay_system/data/raw_flows/sample/
+HTTP Requests/traffic_replay_system/data/decoded_flows/
+HTTP Requests/traffic_replay_system/data/reports/
+HTTP Requests/traffic_replay_system/.venv/
+HTTP Requests/traffic_replay_system/data/*.log
+
+# Editor
+.cursor/
+*.log
